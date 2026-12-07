@@ -1,6 +1,68 @@
 {
-  "lastUpdated": "2026-11-30T05:00:06.248Z",
+  "lastUpdated": "2026-12-07T05:00:08.755Z",
   "tweets": [
+    {
+      "id": "2129602417360826743",
+      "text": "My timeline today is proof of how we are fighting AI with AI in many fields, including cryptography",
+      "date": "2026-12-06T15:42:37.000Z",
+      "url": "https://x.com/adlrocha/status/2129602417360826743",
+      "quotedTweet": {
+        "author": "adlrocha",
+        "text": "The role of hackers has completely changed. One of the attackers that Check Point caught using ARTEX spent two weeks typing \"what's the progress?\" into a console, and their agents came back with more than 300 iOS signing certificates and their passwords. This is how low the",
+        "media": [
+          {
+            "url": "https://pbs.twimg.com/media/HYmhzsHXkAAxkH3?format=png&amp;name=orig",
+            "type": "photo",
+            "width": 2048,
+            "height": 1152
+          }
+        ]
+      }
+    },
+    {
+      "id": "2129508647323742359",
+      "text": "The role of hackers has completely changed. One of the attackers that Check Point caught using ARTEX spent two weeks typing \"what's the progress?\" into a console, and their agents came back with more than 300 iOS signing certificates and their passwords. This is how low the barrier to breaking into a system is today, we just need to write a goal and ask for the progress.\n\nWe were used to dealing with human attackers, and now we have to deal with AI ones, which changes the depth and speed of the attacks.\n\nIn this week's post, \"Fighting AI with AI\", I go through how ARTEX is implemented (it's an agent harness very similar to the ones we use to write code), what it has been doing out there, and how I think we can protect against it. My bet is that the surfaces are still the usual ones, but we can't choose which one to protect first anymore, we need to protect all. And we should be really careful with the identities we are giving to our own agents, or we'll be creating the forgotten accounts of the next wave of incidents ourselves. Because once attackers and defenders are both agents, it all becomes a matter of who can afford to keep going for longer.\n\nLink: https://adlrocha.substack.com/p/adlrocha-fighting-ai-with-ai",
+      "date": "2026-12-06T09:30:00.000Z",
+      "url": "https://x.com/adlrocha/status/2129508647323742359",
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HYmhzsHXkAAxkH3?format=png&amp;name=orig",
+          "type": "photo",
+          "width": 2048,
+          "height": 1152
+        }
+      ]
+    },
+    {
+      "id": "2128542285063197034",
+      "text": "And this right here, ladies and gentlemen, is something that AI won’t be able to take from us and is one of the best things in life. \n\nEven if N=NP, as long as I can still afford to eat one of these every now and then I am happy :)",
+      "date": "2026-12-03T17:30:01.000Z",
+      "url": "https://x.com/adlrocha/status/2128542285063197034",
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HYoZoWjWsAAZ5KE?format=jpg&amp;name=orig",
+          "type": "photo",
+          "width": 1536,
+          "height": 2048
+        }
+      ]
+    },
+    {
+      "id": "2128410367147872490",
+      "text": "How do people have time to tweet? Teach me your secret!",
+      "date": "2026-12-03T08:45:50.000Z",
+      "url": "https://x.com/adlrocha/status/2128410367147872490"
+    },
+    {
+      "id": "2127435382530974068",
+      "text": "I approve!",
+      "date": "2026-11-30T16:11:35.000Z",
+      "url": "https://x.com/adlrocha/status/2127435382530974068",
+      "quotedTweet": {
+        "author": "Pablo R. (Root Rat) - e/acc",
+        "text": "Por favor. Haced que les llegue la idea. Haced que pase. Magia de Twitter. \n\n@NunezFeijoo @Santi_ABASCAL ET al. \n\nTenemos una oportunidad de subirnos a un carro que puede ser el motor del futuro. Tenemos lo más difícil, el capital humano, aquí y expatriado. No perdamos este tren."
+      }
+    },
     {
       "id": "2125895423613145142",
       "text": "We are all thinking about moats, and what makes businesses and projects valuable in the age of AI.\n\nI think how we value companies will completely change, but the fundamentals will always be there.\n\nMy take as a great complement to @tomaspueyo's post below: https://adlrocha.substack.com/p/adlrocha-most-of-ai-moats-are-just",
