@@ -1,6 +1,48 @@
 {
-  "lastUpdated": "2026-12-07T05:00:08.755Z",
+  "lastUpdated": "2026-12-14T05:00:05.922Z",
   "tweets": [
+    {
+      "id": "2132041587014488533",
+      "text": "Nobody has broken your keys (yet). The thing that annoys me the most? The information asymmetry between big tech companies and the rest of the population. \n\nAt the beginning of December the NSA told everyone running national security systems to \"immediately accelerate the transition to post-quantum cryptography\", Anthropic and OpenAI confirmed that their unreleased models had found weaknesses in some of the cryptography we use, and Bitcoin dropped more than 30% in a few days.\n\nI read everything I could find about it, and most of it was either noise or fear. The labs still haven't said which algorithm is affected, or how much an attack costs. What we do have is a date: from 15 March, Chrome will stop trusting certificate authorities whose keys use P-256.\n\nMy bet is that the curves we use for almost everything have lost the safety margin that cryptographers demand, which is very different from someone being able to read your messages tomorrow. \n\nIn this week's post I go through what we actually know, how this cryptography works, what \"broken\" means to a cryptographer, and who should worry today (if you run a certificate authority or hold a lot of crypto, keep reading).\n\nNext week, I am planning to glimpse the way out (assuming there's one).\n\nhttps://adlrocha.substack.com/p/adlrocha-nobody-has-broken-your-keys",
+      "date": "2026-12-13T09:15:00.000Z",
+      "url": "https://x.com/adlrocha/status/2132041587014488533",
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HZPq0NOWwAA6Eor?format=jpg&amp;name=orig",
+          "type": "photo",
+          "width": 1456,
+          "height": 1048
+        }
+      ]
+    },
+    {
+      "id": "2130275306753732716",
+      "text": "Neon is so fun to work with. He is thrilled!",
+      "date": "2026-12-08T12:16:26.000Z",
+      "url": "https://x.com/adlrocha/status/2130275306753732716",
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HZBCFJOXgAEzmLU?format=png&amp;name=orig",
+          "type": "photo",
+          "width": 312,
+          "height": 67
+        }
+      ]
+    },
+    {
+      "id": "2130231977554952338",
+      "text": "I still have that petty satisfaction when I choose one of the options that weren't recommended by my agent.\n\nIt makes me feel like I know better :)",
+      "date": "2026-12-08T09:24:15.000Z",
+      "url": "https://x.com/adlrocha/status/2130231977554952338",
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HZAaXE5XIAA43WN?format=jpg&amp;name=orig",
+          "type": "photo",
+          "width": 1719,
+          "height": 200
+        }
+      ]
+    },
     {
       "id": "2129602417360826743",
       "text": "My timeline today is proof of how we are fighting AI with AI in many fields, including cryptography",
