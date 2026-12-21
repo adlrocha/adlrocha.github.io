@@ -1,6 +1,97 @@
 {
-  "lastUpdated": "2026-12-14T05:00:05.922Z",
+  "lastUpdated": "2026-12-21T05:00:06.235Z",
   "tweets": [
+    {
+      "id": "2134578301905838295",
+      "text": "For most people, the fix for the NSA advisory is a software update that you probably already have.\n\nLast week I wrote about what \"broken\" means to a cryptographer, and I left the most important question for this week: so what do we do about it?\n\nIn this week's post I explain how this new cryptography works, what Anthropic's lattice results mean for it, and what I had to change on my own machine and network (in case it gives you some ideas of what you should be checking yourself).\n\nHere's the post: https://adlrocha.substack.com/p/adlrocha-your-post-quantum-migration",
+      "date": "2026-12-20T09:15:00.000Z",
+      "url": "https://x.com/adlrocha/status/2134578301905838295",
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HZ0JXdxX0AATns-?format=jpg&amp;name=orig",
+          "type": "photo",
+          "width": 1456,
+          "height": 1048
+        }
+      ]
+    },
+    {
+      "id": "2134203157186273610",
+      "text": "This.\n\nI recently re-read 1984. It becomes more current every day",
+      "date": "2026-12-19T08:24:18.000Z",
+      "url": "https://x.com/adlrocha/status/2134203157186273610",
+      "quotedTweet": {
+        "author": "alphaXiv",
+        "text": "Anthropic’s new blog is straight out of 1984\n\nThey're blocking LLM pretraining, tokenization, and scaling research at all sizes on future Opus models while keeping their own internal models unrestricted.\n\nAnthropic: \"Much of the danger comes from the risk of discoveries",
+        "media": [
+          {
+            "url": "https://pbs.twimg.com/media/HZ3u7f2aUAA6Gfl?format=jpg&amp;name=orig",
+            "type": "photo",
+            "width": 1654,
+            "height": 1552
+          }
+        ]
+      }
+    },
+    {
+      "id": "2133673205017793000",
+      "text": "",
+      "date": "2026-12-17T21:18:28.000Z",
+      "url": "https://x.com/adlrocha/status/2133673205017793000",
+      "media": [
+        {
+          "url": "https://video.twimg.com/tweet_video/HZxUd8DXQAA-2z6.mp4",
+          "type": "gif",
+          "poster": "https://pbs.twimg.com/tweet_video_thumb/HZxUd8DXQAA-2z6.jpg",
+          "width": 480,
+          "height": 270
+        }
+      ],
+      "quotedTweet": {
+        "author": "The Hacker News",
+        "text": "‼️ Critical Node.js 26 vulnerability (CVSS 9.8) could let attackers execute code on servers without logging in.\n\nCVE-2026-143945 lies in the built-in JSON.parse() function. Node.js security researchers have reproduced RCE.\n\nUpgrade to 26.15.1 immediately.\n\nFull details ↓",
+        "media": [
+          {
+            "url": "https://pbs.twimg.com/media/HZxAUQlaYAAqM-4?format=jpg&amp;name=orig",
+            "type": "photo",
+            "width": 900,
+            "height": 470
+          }
+        ]
+      }
+    },
+    {
+      "id": "2133547193906692479",
+      "text": "I think people that know me or work with me have heard me say this before x \n\nThis. \n\nModels write now software that is better than that of a top 1% engineer (a few months ago it was only an average engineer).\n\nAnd to your question, no, I don’t know how to identify top 1% engineer code because I am a crappy coder, but I know it is better than whatever I would be able to produce in a decent amount of time, so it works for me",
+      "date": "2026-12-17T12:57:45.000Z",
+      "url": "https://x.com/adlrocha/status/2133547193906692479",
+      "quotedTweet": {
+        "author": "Jean-Michel Lemieux",
+        "text": "Orange is PR velocity at @ShopifyEng. Blue is incidents per 10k PRs.\n\nI’ve spent 35 years in software dreaming of this graph.",
+        "media": [
+          {
+            "url": "https://pbs.twimg.com/media/HZn2z8NXQAERzz2?format=jpg&amp;name=orig",
+            "type": "photo",
+            "width": 2048,
+            "height": 942
+          }
+        ]
+      }
+    },
+    {
+      "id": "2133293602910445761",
+      "text": "Does this qualify like a background agent? You have to love Neon!",
+      "date": "2026-12-16T20:10:04.000Z",
+      "url": "https://x.com/adlrocha/status/2133293602910445761",
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HZr7N0vW0AAs1qK?format=jpg&amp;name=orig",
+          "type": "photo",
+          "width": 949,
+          "height": 75
+        }
+      ]
+    },
     {
       "id": "2132041587014488533",
       "text": "Nobody has broken your keys (yet). The thing that annoys me the most? The information asymmetry between big tech companies and the rest of the population. \n\nAt the beginning of December the NSA told everyone running national security systems to \"immediately accelerate the transition to post-quantum cryptography\", Anthropic and OpenAI confirmed that their unreleased models had found weaknesses in some of the cryptography we use, and Bitcoin dropped more than 30% in a few days.\n\nI read everything I could find about it, and most of it was either noise or fear. The labs still haven't said which algorithm is affected, or how much an attack costs. What we do have is a date: from 15 March, Chrome will stop trusting certificate authorities whose keys use P-256.\n\nMy bet is that the curves we use for almost everything have lost the safety margin that cryptographers demand, which is very different from someone being able to read your messages tomorrow. \n\nIn this week's post I go through what we actually know, how this cryptography works, what \"broken\" means to a cryptographer, and who should worry today (if you run a certificate authority or hold a lot of crypto, keep reading).\n\nNext week, I am planning to glimpse the way out (assuming there's one).\n\nhttps://adlrocha.substack.com/p/adlrocha-nobody-has-broken-your-keys",

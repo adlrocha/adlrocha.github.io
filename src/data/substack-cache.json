@@ -1,6 +1,12 @@
 {
-  "lastUpdated": "2026-12-14T05:00:01.189Z",
+  "lastUpdated": "2026-12-21T05:00:01.487Z",
   "posts": [
+    {
+      "title": "@adlrocha - Your post-quantum migration is mostly a software update",
+      "link": "https://adlrocha.substack.com/p/adlrocha-your-post-quantum-migration",
+      "date": "2026-12-20T09:01:50.000Z",
+      "description": "Lattices, hybrids, and the keys you&#8217;ll still have to rotate by hand..."
+    },
     {
       "title": "@adlrocha - Nobody has broken your keys (yet)",
       "link": "https://adlrocha.substack.com/p/adlrocha-nobody-has-broken-your-keys",
