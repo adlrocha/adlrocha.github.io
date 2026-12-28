@@ -1,6 +1,188 @@
 {
-  "lastUpdated": "2026-12-21T05:00:06.235Z",
+  "lastUpdated": "2026-12-28T05:00:05.090Z",
   "tweets": [
+    {
+      "id": "2137277921186463976",
+      "text": "Man, this pi roam thing is amazing",
+      "date": "2026-12-27T20:02:19.000Z",
+      "url": "https://x.com/adlrocha/status/2137277921186463976",
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/Haki4taXQAEao2k?format=jpg&amp;name=orig",
+          "type": "photo",
+          "width": 1240,
+          "height": 2048
+        }
+      ]
+    },
+    {
+      "id": "2137170248772022376",
+      "text": "Claude is getting unusable for any advanced or deep tech project. Everything is tagged as harmful.\n\nI triggered the biology safeguards.\n\nIs Gemini Neon better in this regard. I’ve been paying Neon per tokens, but I am seriously considering switching all my subscriptions.",
+      "date": "2026-12-27T12:54:28.000Z",
+      "url": "https://x.com/adlrocha/status/2137170248772022376",
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HajA1MVWoAA6JlM?format=jpg&amp;name=orig",
+          "type": "photo",
+          "width": 1260,
+          "height": 941
+        }
+      ]
+    },
+    {
+      "id": "2137152172072829131",
+      "text": "These past 30 days have been rough for my newsletter in term of followers.\n\nAlways, always show up!",
+      "date": "2026-12-27T11:42:38.000Z",
+      "url": "https://x.com/adlrocha/status/2137152172072829131",
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HaiwYsMXUAAnU0I?format=jpg&amp;name=orig",
+          "type": "photo",
+          "width": 1260,
+          "height": 852
+        }
+      ]
+    },
+    {
+      "id": "2136060158459432990",
+      "text": "I can’t express in words how refreshing it is to read books written pre-GPT after a few months of consuming Internet posts without having the time to read a proper book,\n\nI hate LLM-assisted write ups (of any kind). \n\n(Btw, this is probably the edition that I like the most from the books I own. Is just beautiful)",
+      "date": "2026-12-24T11:23:22.000Z",
+      "url": "https://x.com/adlrocha/status/2136060158459432990",
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HaTPX6HXsAIeZ3N?format=jpg&amp;name=orig",
+          "type": "photo",
+          "width": 720,
+          "height": 1000
+        }
+      ]
+    },
+    {
+      "id": "2136037222738772333",
+      "text": "¿No tienes curiosidad por saber que número eres en la mesa?\n\nSpoiler alert: cabemos todos!",
+      "date": "2026-12-24T09:52:14.000Z",
+      "url": "https://x.com/adlrocha/status/2136037222738772333",
+      "quotedTweet": {
+        "author": "Pablo Grueso",
+        "text": "Esta semana media España hemos hecho planes con un dinero que no nos ha tocado.\n\nAhora te pido un minuto para el dinero que sí tienes: dinos, sin compromiso, cuánto y en qué te gustaría invertir en 2027. \nCon esa cifra negociaremos los primeros inmuebles de @Shellmentcom. \n¿Me",
+        "media": [
+          {
+            "url": "https://pbs.twimg.com/media/HaS3liwXwAAQjAB?format=jpg&amp;name=orig",
+            "type": "photo",
+            "width": 1600,
+            "height": 900
+          }
+        ]
+      }
+    },
+    {
+      "id": "2135824455100223966",
+      "text": "That moment of the week. Fortunately , it will be back to 100% in just a few hours, and I have a DGX Spark in parallel brrrr'ing hard!\n\nHappy XMAS building, everyone!",
+      "date": "2026-12-23T19:46:46.000Z",
+      "url": "https://x.com/adlrocha/status/2135824455100223966",
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HaP4sLPWYAAPHxJ?format=png&amp;name=orig",
+          "type": "photo",
+          "width": 679,
+          "height": 29
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HaP4_0nWkAAwlfJ?format=jpg&amp;name=orig",
+          "type": "photo",
+          "width": 807,
+          "height": 975
+        }
+      ]
+    },
+    {
+      "id": "2135691984375320631",
+      "text": "Looped transformers can be great in terms of performance, and it can be a huge opportunity to help push models into more constrained hardware (with its obvious consequence to local AI).\n\nBut from the safety perspective, there is one scary thing. Instead of reasoning at inference time through (somewhat legible) English Chain of Thought transcripts, models will start reasoning in latent space through the looped layers.\n\nThis means \"bye bye\" to being able to read the reasoning of agents in an incident like we did in the OpenAI/Hugging Face one from July.\n\nI warned you about this a few months ago (I'll try to find the tweet in a bit).",
+      "date": "2026-12-23T11:00:22.000Z",
+      "url": "https://x.com/adlrocha/status/2135691984375320631",
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HaOAihoXUAExPVn?format=jpg&amp;name=orig",
+          "type": "photo",
+          "width": 1344,
+          "height": 756
+        }
+      ]
+    },
+    {
+      "id": "2135474301159768561",
+      "text": "I just merged my first PR fully implemented end-to-end with a local model.\n\nAnd it feels good! I guess this is what people feel when they bake their own bread.\n\nI can't wait for Kimi-Flash :) \n\nI want more hardware and I accept donations",
+      "date": "2026-12-22T20:35:23.000Z",
+      "url": "https://x.com/adlrocha/status/2135474301159768561",
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HaK6aRTWIAAadbh?format=png&amp;name=orig",
+          "type": "photo",
+          "width": 489,
+          "height": 143
+        }
+      ]
+    },
+    {
+      "id": "2135346110785048588",
+      "text": "Lo he rellenado  nada más recibir el correo y aún así soy el número 3... pues si que se da prisa la comunidad de @Shellmentcom \n\nPor si quieres echarle un ojo: https://shellment.com/es/tu-2027",
+      "date": "2026-12-22T12:06:00.000Z",
+      "url": "https://x.com/adlrocha/status/2135346110785048588",
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HaI4Mk4XIAAtNWN?format=png&amp;name=orig",
+          "type": "photo",
+          "width": 760,
+          "height": 480
+        }
+      ]
+    },
+    {
+      "id": "2135316872694542488",
+      "text": "I think I am going to keep bragging for some, but I love how good some models are becoming for local use. \n\nMy Spark is going brrr!!!\n\nI think I'll need to come back to the market for some hardware.",
+      "date": "2026-12-22T10:09:49.000Z",
+      "url": "https://x.com/adlrocha/status/2135316872694542488",
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HaIrKuHXwAALlKu?format=jpg&amp;name=orig",
+          "type": "photo",
+          "width": 1540,
+          "height": 984
+        }
+      ]
+    },
+    {
+      "id": "2135300579979067683",
+      "text": "I can't wait to test this! And if it ends up fitting in a single DGX Spark get ready for some fun!",
+      "date": "2026-12-22T09:05:04.000Z",
+      "url": "https://x.com/adlrocha/status/2135300579979067683",
+      "quotedTweet": {
+        "author": "Kimi.ai",
+        "text": "Meet Kimi K3.2 Flash — our first Flash model for everyday work, built for speed and cost efficiency.\n\n1M context. Native image & video inputs.\n\nRolling out today across Kimi Work, Kimi Code, https://Kimi.ai, and the Kimi app. \n\n🔗 Tech Blog: https://kimi.ai/blog/kimi-k3-2-flash",
+        "media": [
+          {
+            "url": "https://pbs.twimg.com/media/HaG9VUbbEAAAxg3?format=jpg&amp;name=orig",
+            "type": "photo",
+            "width": 1280,
+            "height": 720
+          }
+        ]
+      }
+    },
+    {
+      "id": "2134952925482926433",
+      "text": "Are you kidding me? DeepSeek4.1 with 75tok/s in a single spark.\n\nLocal AI is so fun. I can't wait for the market to be swamped with old hardware that I can buy and repurpose",
+      "date": "2026-12-21T10:03:37.000Z",
+      "url": "https://x.com/adlrocha/status/2134952925482926433",
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HaDgLWtXMAAjant?format=jpg&amp;name=orig",
+          "type": "photo",
+          "width": 1595,
+          "height": 880
+        }
+      ]
+    },
     {
       "id": "2134578301905838295",
       "text": "For most people, the fix for the NSA advisory is a software update that you probably already have.\n\nLast week I wrote about what \"broken\" means to a cryptographer, and I left the most important question for this week: so what do we do about it?\n\nIn this week's post I explain how this new cryptography works, what Anthropic's lattice results mean for it, and what I had to change on my own machine and network (in case it gives you some ideas of what you should be checking yourself).\n\nHere's the post: https://adlrocha.substack.com/p/adlrocha-your-post-quantum-migration",
