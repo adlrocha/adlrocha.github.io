@@ -1,4 +1,5 @@
 // @ts-check
+import { unified } from '@astrojs/markdown-remark';
 import { defineConfig } from 'astro/config';
 
 // https://astro.build/config
@@ -11,6 +12,8 @@ export default defineConfig({
     allowedHosts: ['lily', '.ts.net']
   },
   markdown: {
+    // Astro's default processor turns the posts' dashes and some quotes into different ones.
+    processor: unified(),
     shikiConfig: {
       theme: 'github-dark',
       wrap: true
