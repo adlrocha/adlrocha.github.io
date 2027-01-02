@@ -6,7 +6,10 @@ import PostListItem from '../../components/PostListItem.astro';
 import { getCollection } from 'astro:content';
 
 const posts = await getCollection('til', ({ data }) => !data.draft);
-const sortedPosts = posts.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+const sortedPosts = posts.sort(
+  // Newest first; the file names order posts of the same day.
+  (a, b) => b.data.date.valueOf() - a.data.date.valueOf() || b.id.localeCompare(a.id)
+);
 ---
 
 <BaseLayout

@@ -20,10 +20,16 @@
     "career-map:test": "node --test career-map/build.test.mjs career-map/export.test.mjs"
   },
   "dependencies": {
-    "astro": "^5.16.9",
+    "@astrojs/markdown-remark": "^7.4.0",
+    "astro": "^7.5.4",
     "fast-xml-parser": "^5.3.3"
   },
   "devDependencies": {
     "tsx": "^4.7.0"
+  },
+  "overrides": {
+    "css-select": "^7.0.0",
+    "css-what": "^8.1.0",
+    "domutils": "^4.1.2"
   }
 }
